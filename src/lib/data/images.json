@@ -1,0 +1,378 @@
+{
+ "camiseta-manga-curta": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 2,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 3,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 4,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 5,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 6,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 7,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 8,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "regata": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "camiseta-manga-longa": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 2,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 3,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 4,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 5,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "bermuda": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 2,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  },
+  {
+   "n": 3,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  }
+ ],
+ "calca": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 2,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 3,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 4,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 5,
+   "widths": [
+    600,
+    768
+   ],
+   "mockup": false
+  },
+  {
+   "n": 6,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "shorts-saia": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "legging-flanelada": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "shorts-ciclista": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "blusa-capuz": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    765
+   ],
+   "mockup": false
+  },
+  {
+   "n": 2,
+   "widths": [
+    600,
+    765
+   ],
+   "mockup": false
+  },
+  {
+   "n": 3,
+   "widths": [
+    600,
+    765
+   ],
+   "mockup": false
+  },
+  {
+   "n": 4,
+   "widths": [
+    600,
+    765
+   ],
+   "mockup": false
+  },
+  {
+   "n": 5,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "jaqueta": [
+  {
+   "n": 1,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 2,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 3,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 4,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 5,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 6,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 7,
+   "widths": [
+    600,
+    1200
+   ],
+   "mockup": false
+  },
+  {
+   "n": 8,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  },
+  {
+   "n": 9,
+   "widths": [
+    600,
+    900
+   ],
+   "mockup": true
+  }
+ ],
+ "hero-1": [
+  600,
+  1000,
+  1400
+ ],
+ "hero-2": [
+  600,
+  1000,
+  1400
+ ],
+ "hero-3": [
+  600,
+  765
+ ],
+ "cat-camisetas": [
+  600,
+  1000,
+  1400
+ ],
+ "cat-calcas-e-shorts": [
+  600,
+  768
+ ],
+ "cat-agasalhos": [
+  600,
+  765
+ ],
+ "look-feminino": [
+  600,
+  768
+ ],
+ "look-masculino": [
+  600,
+  1000,
+  1400
+ ]
+}
